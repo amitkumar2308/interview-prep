@@ -1,0 +1,48 @@
+Lecture 1: Node.js Fundamentals – The Backend Engine
+
+Goal: Understand what Node.js is, why it’s powerful, and how to start coding your first backend logic. We’ll go step by step, with mini coding exercises.
+
+1️⃣ What is Node.js?
+
+Node.js is a JavaScript runtime built on Chrome’s V8 engine.
+
+It allows you to run JS outside the browser, like on a server.
+
+It’s event-driven and non-blocking, which makes it perfect for building fast, scalable backend apps.
+
+Key Idea: Unlike regular JS in browsers (frontend), Node.js lets you handle server tasks like file reading, database connections, APIs, all in JS.
+
+2️⃣ Node.js Architecture Basics
+
+Single-threaded: Node uses one thread, but handles many requests using async callbacks.
+
+Event Loop: Handles multiple tasks efficiently without blocking.
+
+Non-blocking I/O: Reads/writes files, databases without stopping the server.
+
+Analogy: Imagine a chef (Node.js) who can take multiple orders at once without waiting for one dish to finish before starting another.
+
+3️⃣ Your First Node.js Script
+
+Step 1: Setup
+
+Install Node.js from nodejs.org
+
+Verify:
+
+node -v
+npm -v
+
+
+Step 2: Create a file app.js
+
+// app.js
+console.log("Welcome to Node.js Backend World!");
+
+
+Run it:
+
+node app.js
+
+
+✅ You’ll see: Welcome to Node.js Backend World!
